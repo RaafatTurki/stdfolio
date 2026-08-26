@@ -471,7 +471,7 @@ With three remote participants:
 Alice ────┼──1 Mbps──► Carol
           └──1 Mbps──► David
 ```
-Alice is now uploading roughly 6 Mbps worth of video.\
+Alice is now uploading roughly 3 Mbps worth of video.\
 And each additional participant adds another outgoing copy.
 
 That's one reason Vivid intentionally treats rooms as small and currently defaults to a maximum of 8 participants.
@@ -651,9 +651,10 @@ That produces another video track. Then vivid can attach that track to the exist
 
 Conceptually:
 ```ascii
-Camera ──────────┐
-Microphone ──────┼──► PeerConnection
-Screen ──────────┘
+Camera Track ─────────────┐
+Microphone Track ─────────┼──► PeerConnection
+ScreenShare Audio Track ──┤
+ScreenShare Video Track ──┘
 ```
 The same underlying WebRTC connection isn't limited to one camera stream. It's transporting media tracks.
 
@@ -725,7 +726,7 @@ Using port `:443` makes TURN traffic look much more like ordinary HTTPS traffic 
 Which gives it a better chance of passing through restrictive firewalls.
 
 Supporting this would require enabling TLS on coturn,
-providing a certificate for the TURN hostname, and advertising additional turns: URLs in Vivid's ICE server configuration.
+providing a certificate for the TURN hostname, and advertising additional turn URLs in Vivid's ICE server configuration.
 
 It adds some deployment and certificate-management complexity,
 but would make Vivid considerably more reliable on networks where UDP traffic is blocked
