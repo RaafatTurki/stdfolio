@@ -60,6 +60,12 @@
       "desc": "Web realtime multiplayer coup game",
       "link": "https://coup.raafat.io",
       "stack": ["TS", "Svelte", "Bun", "Docker", "WebSocket", "Caddy"]
+    },
+    {
+      "name": "Chessy",
+      "desc": "Chess web app with a Stockfish WASM bot opponent",
+      "link": "https://chess.raafat.io",
+      "stack": ["TS", "Bun", "Docker", "Caddy", "WASM"]
     }
   ]
 }
