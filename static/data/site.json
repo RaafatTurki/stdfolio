@@ -62,7 +62,7 @@
       "stack": ["TS", "Svelte", "Bun", "Docker", "WebSocket", "Caddy"]
     },
     {
-      "name": "Chessy",
+      "name": "Chess",
       "desc": "Chess web app with a Stockfish WASM bot opponent",
       "link": "https://chess.raafat.io",
       "stack": ["TS", "Bun", "Docker", "Caddy", "WASM"]
