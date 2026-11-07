@@ -33,7 +33,8 @@
     "STUN": "https://en.wikipedia.org/wiki/STUN",
     "TURN": "https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT",
     "ICE": "https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment",
-    "PWA": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+    "PWA": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps",
+    "i18n": "https://en.wikipedia.org/wiki/Internationalization_and_localization"
   },
   "projects": [
     {
@@ -66,6 +67,12 @@
       "desc": "Chess web app with a Stockfish WASM bot opponent",
       "link": "https://chess.raafat.io",
       "stack": ["TS", "Bun", "Docker", "Caddy", "WASM"]
+    },
+    {
+      "name": "Ranem",
+      "desc": "Landing page for Ranem, an industrial machinery importer company",
+      "link": "https://ranem.co",
+      "stack": ["TS", "Svelte", "i18n"]
     }
   ]
 }
