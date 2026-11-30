@@ -14,6 +14,7 @@ const name = $derived(site?.name ?? 'Anon')
 const email = $derived(site?.email ?? 'hello@domain.dev')
 const status = $derived(site?.status ?? 'Backend delivery, data systems, and integrations')
 const resumeLink = $derived(site?.resume_link ?? 'https://resume.raafat.io')
+const commissionLink = $derived(site?.commission_link ?? 'https://vertex.raafat.io')
 const year = new Date().getFullYear()
 
 let emailCopied = $state(false)
@@ -78,6 +79,15 @@ async function copyEmail() {
         </button>
       </div>
       <a class="status mono" href={resumeLink} target="_blank" rel="noreferrer">RESUME</a>
+      <a
+        class="status status-cta mono"
+        href={commissionLink}
+        target="_blank"
+        rel="noreferrer"
+        title="Commission an app, website, backend or system through Vertex"
+      >
+        COMMISSION WORK <span aria-hidden="true">↗</span>
+      </a>
     </div>
   </section>
 

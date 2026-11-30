@@ -192,6 +192,19 @@ textarea {
   background: rgba(67, 255, 106, 0.12);
 }
 
+.status-cta {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.status-cta:hover {
+  border-color: var(--accent);
+  background: transparent;
+  color: var(--accent);
+}
+
 .status-split {
   display: inline-flex;
   align-items: stretch;

@@ -17,6 +17,7 @@ export type SiteData = {
   status?: string
   email?: string
   resume_link?: string
+  commission_link?: string
   links?: Link[]
   tech?: Record<string, string>
   projects?: Project[]
@@ -72,6 +73,7 @@ export const parseSiteData = (value: unknown): SiteData | null => {
     status: asString(value.status),
     email: asString(value.email),
     resume_link: asString(value.resume_link),
+    commission_link: asString(value.commission_link),
     links: asArray(value.links, parseLink),
     tech: asStringRecord(value.tech),
     projects: asArray(value.projects, parseProject)
