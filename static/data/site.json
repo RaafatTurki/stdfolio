@@ -34,7 +34,9 @@
     "TURN": "https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT",
     "ICE": "https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment",
     "PWA": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps",
-    "i18n": "https://en.wikipedia.org/wiki/Internationalization_and_localization"
+    "i18n": "https://en.wikipedia.org/wiki/Internationalization_and_localization",
+    "Bubble Tea": "https://github.com/charmbracelet/bubbletea",
+    "llama.cpp": "https://github.com/ggml-org/llama.cpp"
   },
   "projects": [
     {
@@ -55,6 +57,12 @@
       "link": "https://vivid.raafat.io",
       "stack": ["Go", "Svelte", "TS", "Gorilla", "Bun", "WebSocket", "WebRTC", "WASM", "STUN", "TURN", "ICE", "Docker", "Caddy", "PWA"]
 
+    },
+    {
+      "name": "Loom",
+      "desc": "Terminal UI to find, download and run local LLMs with llama.cpp",
+      "link": "https://loom.raafat.io",
+      "stack": ["Go", "Bubble Tea", "llama.cpp"]
     },
     {
       "name": "Coup",
