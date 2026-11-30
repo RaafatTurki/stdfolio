@@ -79,7 +79,7 @@
     },
     {
       "name": "Ranem",
-      "desc": "Landing page for Ranem, an industrial machinery importer company",
+      "desc": "Landing page for an industrial machinery importer company",
       "link": "https://ranem.co",
       "stack": ["TS", "Svelte", "i18n"]
     }
